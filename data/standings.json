@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:07:34Z",
+  "updatedAt": "2026-11-29T15:03:14Z",
   "source": "scraped",
   "season": 2026,
   "riders": [
@@ -32,7 +32,7 @@
       "num": "10",
       "name": "P. Acosta\n                                                            \n                                                                                                                            Red Bull KTM Factory Racing",
       "team": "",
-      "pts": 318,
+      "pts": 334,
       "flag": "🇪🇸"
     },
     {
@@ -40,7 +40,7 @@
       "num": "17",
       "name": "A. Ogura\n                                                            \n                                                                                                                            Trackhouse Racing Team",
       "team": "",
-      "pts": 315,
+      "pts": 325,
       "flag": "🇯🇵"
     },
     {
@@ -48,7 +48,7 @@
       "num": "12",
       "name": "F. Di Giannantonio\n                                                            \n                                                                                                                            Team VR46",
       "team": "",
-      "pts": 303,
+      "pts": 310,
       "flag": "🇮🇹"
     },
     {
@@ -56,7 +56,7 @@
       "num": "23",
       "name": "R. Fernández\n                                                            \n                                                                                                                            Trackhouse Racing Team",
       "team": "",
-      "pts": 283,
+      "pts": 308,
       "flag": ""
     },
     {
@@ -80,7 +80,7 @@
       "num": "4",
       "name": "E. Bastianini\n                                                            \n                                                                                                                            Tech 3",
       "team": "",
-      "pts": 159,
+      "pts": 167,
       "flag": "🇮🇹"
     },
     {
@@ -88,7 +88,7 @@
       "num": "8",
       "name": "F. Aldeguer\n                                                            \n                                                                                                                            Gresini Racing",
       "team": "",
-      "pts": 139,
+      "pts": 148,
       "flag": "🇪🇸"
     },
     {
@@ -104,7 +104,7 @@
       "num": "6",
       "name": "L. Marini\n                                                            \n                                                                                                                            Honda HRC",
       "team": "",
-      "pts": 124,
+      "pts": 125,
       "flag": ""
     },
     {
@@ -112,7 +112,7 @@
       "num": "2",
       "name": "F. Quartararo\n                                                            \n                                                                                                                            Yamaha Factory Racing",
       "team": "",
-      "pts": 85,
+      "pts": 87,
       "flag": "🇫🇷"
     },
     {
@@ -120,7 +120,7 @@
       "num": "3",
       "name": "D. Moreira\n                                                            \n                                                                                                                            Team LCR",
       "team": "",
-      "pts": 78,
+      "pts": 82,
       "flag": ""
     },
     {
@@ -136,24 +136,24 @@
       "num": "5",
       "name": "J. Zarco\n                                                            \n                                                                                                                            Team LCR",
       "team": "",
-      "pts": 63,
+      "pts": 66,
       "flag": "🇫🇷"
     },
     {
       "pos": 18,
+      "num": "3",
+      "name": "J. Mir\n                                                            \n                                                                                                                            Honda HRC",
+      "team": "",
+      "pts": 39,
+      "flag": "🇪🇸"
+    },
+    {
+      "pos": 19,
       "num": "1",
       "name": "J. Miller\n                                                            \n                                                                                                                            Pramac Racing",
       "team": "",
       "pts": 34,
       "flag": "🇦🇺"
-    },
-    {
-      "pos": 19,
-      "num": "3",
-      "name": "J. Mir\n                                                            \n                                                                                                                            Honda HRC",
-      "team": "",
-      "pts": 33,
-      "flag": "🇪🇸"
     },
     {
       "pos": 20,
